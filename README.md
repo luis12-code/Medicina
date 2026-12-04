@@ -1,16 +1,13 @@
 <!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clínica Salud Integral | Atención Médica Profesional</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Font Awesome para iconos médicos y redes sociales -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Clínica Salud Integral | Atención Médica Profesional </title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script>
         tailwind.config = {
@@ -45,7 +42,7 @@
 </head>
 <body class="bg-slate-50 text-slate-700 font-sans antialiased selection:bg-medical-100 selection:text-medical-900">
     <!-- ==================== 1. NAVEGACIÓN SUPERIOR FIJA ==================== -->
-    <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm transition-all">
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm transition-all">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                 <!-- Logo de la práctica -->
@@ -738,8 +735,7 @@
                     <i class="fa-solid fa-bolt"></i> Sistema Automatizado
                 </span>
                 <h2 class="font-heading font-bold text-3xl sm:text-4xl text-slate-900">Agenda de Fichas Automático</h2>
-                <p class="text-slate-600">
-                    Selecciona el servicio, elige la fecha y hora de tu preferencia y obtén tu <strong>ficha digital de atención al instante</strong> sin llamadas ni filas.
+                <p class="text-slate-600"> Selecciona el servicio, elige la fecha y hora de tu preferencia y obtén tu <strong> ficha digital de atención al instante</strong> sin llamadas ni filas.
                 </p>
             </div>
             <div class="bg-white rounded-3xl shadow-xl shadow-slate-200/60 border border-slate-200/80 overflow-hidden">
