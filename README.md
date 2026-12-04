@@ -107,7 +107,7 @@
                         <span>Atención Médica Humana y Especializada</span>
                     </div>
                     <h1 class="font-heading font-extrabold text-3xl sm:text-4xl md:text-5xl text-slate-900 leading-tight">
-                        Bienvenidos a <span class="text-transparent bg-clip-text bg-gradient-to-r from-medical-600 to-skysoft-600">[Clínica Salud Integral]</span>
+                        Bienvenidos a <span class="text-transparent bg-clip-text bg-gradient-to-r from-medical-600 to-skysoft-600">Clínica Fernández</span>
                     </h1>
                     <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0">
                         Comprometidos con tu bienestar y el de tu familia. Ofrecemos atención médica personalizada, diagnósticos precisos y un acompañamiento cálido donde cada paciente es nuestra máxima prioridad.
@@ -624,8 +624,8 @@
                                 <span class="inline-block bg-medical-100 text-medical-800 text-xs font-bold px-3 py-1 rounded-full mb-2">
                                     Currículo Profesional
                                 </span>
-                                <h3 class="font-heading font-bold text-2xl text-slate-900">Dr. [Nombre y Apellido]</h3>
-                                <p class="text-medical-700 font-medium text-sm">Médico Cirujano • Especialista en Medicina Interna</p>
+                                <h3 class="font-heading font-bold text-2xl text-slate-900">Dra. Delina Fernández Choque</h3>
+                                <p class="text-medical-700 font-medium text-sm">Médica Cirujana • Especialista en Medicina Interna</p>
                                 <p class="text-xs text-slate-500 mt-1">Matrícula Profesional N.º [00000-M]</p>
                             </div>
                         </div>
@@ -636,7 +636,7 @@
                                 </div>
                                 <div>
                                     <h4 class="font-bold text-slate-900">Formación Académica</h4>
-                                    <p class="text-slate-600">Doctor en Medicina y Cirugía – Universidad Mayor (Graduado con Honores). Especialidad en Medicina Clínica y Diagnóstico.</p>
+                                    <p class="text-slate-600">Doctora en Medicina y Cirugía – Universidad Mayor (Graduado con Honores). Especialidad en Medicina Clínica y Diagnóstico.</p>
                                 </div>
                             </div>
                             <div class="flex items-start gap-3">
@@ -717,7 +717,7 @@
                         title="Mapa de ubicación de la clínica"
                         class="w-full h-full min-h-[340px] border-0"
                         loading="lazy"
-                        src="https://www.openstreetmap.org/export/embed.html?bbox=-68.1400%2C-16.5100%2C-68.1150%2C-16.4920&amp;layer=mapnik&amp;marker=-16.5000%2C-68.1275">
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=-66.1700%2C-17.4000%2C-66.1300%2C-17.3700&amp;layer=mapnik&amp;marker=-17.385611%2C-66.148611">
                     </iframe>
                     <div class="absolute bottom-3 left-3 bg-white/95 backdrop-blur px-3.5 py-2 rounded-xl shadow text-xs font-semibold text-slate-700 flex items-center gap-2">
                         <span class="w-2.5 h-2.5 rounded-full bg-medical-600"></span>
