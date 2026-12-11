@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title> Clínica Salud Integral | Atención Médica Profesional </title>
+<title> Clínica Fernández | Atención Médica Profesional </title>
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -295,7 +295,7 @@
                         </div>
                         <h3 class="font-heading font-bold text-xl text-slate-900 mb-3">Especialidades Médicas</h3>
                         <p class="text-sm text-slate-600 mb-6">
-                            Atención especializada de alta precisión *(personalizable según tu área médica principal)*:
+                            Atención especializada de alta precisión Cirugía Cardiovascular:
                         </p>
                     </div>
                     <a href="#agenda" onclick="preselectService('Consulta de Especialidad')" class="w-full text-center py-3 px-4 rounded-xl bg-medical-600 text-white font-semibold text-sm hover:bg-medical-700 shadow-sm transition-colors">
