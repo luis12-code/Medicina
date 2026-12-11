@@ -134,47 +134,35 @@
       </div>
     </div>
   </section>
-
-
 <section id="galeria">
   <div class="container">
-
     <div class="section-head">
       <h2>Galería</h2>
       <p>Conoce nuestros espacios y actividades informativas.</p>
     </div>
-
     <div class="gallery">
-
     <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=700&q=85" alt="Ambiente de consultorio">
-
     <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=700&q=85" alt="Profesional de salud trabajando">
-
     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhUbPed5acruEp6L0BweWGWaV5YMLcEUTaw6Z_EQ-sdJUPxoKNasPw_Y9e&s=10" alt="Equipo médico">
-
     <iframe
         src="https://www.youtube.com/embed/988wyM_POWc"
         title="Video informativo"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         allowfullscreen>
     </iframe>
-
     <img src="https://media.istockphoto.com/id/2191192404/es/foto/vestidos-con-equipo-de-protecci%C3%B3n-completo-diversos-cirujanos-y-enfermeras-se-coordinan-como.jpg?s=612x612&w=0&k=20&c=J59_M-2YZL8ZgjGaLZsv6qNwrUV6oH92Al2E4tZ5j-Q=" alt="Equipo médico">
-
     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdp27rPmwmeDCZSelyqn8QHdfg6Y4G4X057YS0hO50t0lrGwNc7ePFgKdz&s=10" alt="Equipo médico">
 
 </div>
-
     <p class="notice">.</p>
 
   </div>
 </section>
-
   <section class="soft" id="nosotros">
     <div class="container">
       <div class="section-head"><h2>Sobre nosotros</h2><p>Conoce quiénes somos y qué nos inspira a cuidar de tu salud.</p></div>
       <div class="profile">
-        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=85" alt="Retrato de profesional médico">
+        <img src="https://png.pngtree.com/png-vector/20250621/ourmid/pngtree-cute-cartoon-of-a-female-doctor-in-lab-coat-with-stethoscope-png-image_16568073.png?auto=format&fit=crop&w=600&q=85" alt="Retrato de profesional médico">
         <div>
           <h3>Dra. Delina Fernandez Choque</h3>
           <p><strong>Área de interés: Cirugía cardiovascular</strong></p>
@@ -186,7 +174,6 @@ Doctora en Medicina y Cirugía – Universidad Mayor (Graduado con Honores). Esp
           <p class="muted">Más de 12 años de experiencia en consulta externa, atención hospitalaria y manejo de enfermedades crónicas..</p>
           <p><strong>Credenciales y Menbresias</strong></p>
           <p class="muted">Colegio Médico Nacional • Sociedad de Medicina Interna • </p>
-          
           <div class="socials">
             <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
             <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
@@ -222,14 +209,10 @@ Doctora en Medicina y Cirugía – Universidad Mayor (Graduado con Honores). Esp
         <span class="w-2.5 h-2.5 rounded-full bg-medical-600"></span>
         <span>Consultorio Médico • Acceso con Ascensor</span>
     </div>
-</div>
-
-       
+</div> 
       </div>
     </div>
   </section>
-
- 
 <!-- ==================== AGENDA DE FICHAS AUTOMÁTICO ==================== -->
 <section class="soft" id="agenda">
 
@@ -474,32 +457,24 @@ Doctora en Medicina y Cirugía – Universidad Mayor (Graduado con Honores). Esp
   </style>
 
   <div class="container">
-
     <div class="section-head">
       <span class="agenda-badge"></span>
       <h2>Agenda de Fichas Automático</h2>
       <p>Selecciona el servicio, elige la fecha y hora de tu preferencia y obtén tu <strong>ficha digital de atención al instante</strong>.</p>
     </div>
-
     <div class="agenda-card">
-
       <!-- FORMULARIO -->
       <form id="appointmentForm" class="agenda-form">
-
         <h3>1. Completa los datos de tu cita</h3>
-
         <div class="form-grid">
-
           <div class="field">
             <label for="nombre">Nombre completo *</label>
             <input id="nombre" name="nombre" required placeholder="Ej. María Gómez">
           </div>
-
           <div class="field">
             <label for="telefono">Teléfono / WhatsApp *</label>
             <input id="telefono" name="telefono" type="tel" required placeholder="Ej. +591 70000000">
           </div>
-
           <div class="field full">
             <label for="servicio">Servicio / Especialidad *</label>
             <select id="servicio" name="servicio" required>
@@ -510,12 +485,10 @@ Doctora en Medicina y Cirugía – Universidad Mayor (Graduado con Honores). Esp
               <option>Chequeo Preventivo Completo</option>
             </select>
           </div>
-
           <div class="field">
             <label for="fecha">Fecha deseada *</label>
             <input id="fecha" name="fecha" type="date" required>
           </div>
-
           <div class="field">
             <label for="hora">Horario disponible *</label>
             <select id="hora" name="hora" required>
@@ -528,36 +501,26 @@ Doctora en Medicina y Cirugía – Universidad Mayor (Graduado con Honores). Esp
               <option>06:30 PM (Turno Tarde)</option>
             </select>
           </div>
-
           <div class="field full">
             <label for="mensaje">Motivo de consulta (opcional)</label>
             <textarea id="mensaje" name="mensaje" rows="3" placeholder="Escribe un breve motivo de consulta..."></textarea>
           </div>
-
         </div>
-
         <button class="btn agenda-submit" type="submit">
           🎟 Generar Ficha Automática
         </button>
-
         <div id="confirmation" role="status"></div>
-
       </form>
-
       <!-- COMPROBANTE DIGITAL -->
       <div class="ticket-panel">
-
         <div>
           <span class="ticket-label">COMPROBANTE DIGITAL</span>
           <h3>Tu Ficha de Atención</h3>
-
           <div id="ticket-placeholder" class="ticket-placeholder">
             <div class="ticket-icon">🧾</div>
             <p>Completa el formulario para emitir automáticamente tu número de ficha y código de reserva.</p>
           </div>
-
           <div id="ticket-result" class="ticket-result" hidden>
-
             <div class="ticket-header">
               <div>
                 <span>FICHA GENERADA</span>
@@ -565,7 +528,6 @@ Doctora en Medicina y Cirugía – Universidad Mayor (Graduado con Honores). Esp
               </div>
               <div class="ticket-check">✓</div>
             </div>
-
             <div class="ticket-details">
               <div><span>Paciente:</span><strong id="ticket-name">-</strong></div>
               <div><span>Servicio:</span><strong id="ticket-service">-</strong></div>
@@ -573,25 +535,19 @@ Doctora en Medicina y Cirugía – Universidad Mayor (Graduado con Honores). Esp
               <div><span>Horario:</span><strong id="ticket-time">-</strong></div>
               <div><span>Contacto:</span><strong id="ticket-phone">-</strong></div>
             </div>
-
             <button type="button" id="copyTicket" class="copy-ticket">
               📋 Copiar Ficha
             </button>
-
             <p id="copy-feedback" class="copy-feedback" hidden>
               ¡Datos de la ficha copiados!
             </p>
-
           </div>
         </div>
-
         <div class="ticket-footer">
           <p>ⓘ Presenta tu código 10 minutos antes de tu hora.</p>
           <p>🔒 Tus datos son confidenciales y de uso médico.</p>
         </div>
-
       </div>
-
     </div>
   </div>
 
