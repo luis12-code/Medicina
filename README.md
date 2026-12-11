@@ -281,24 +281,6 @@
                         <p class="text-sm text-slate-600 mb-6">
                             Atención primaria integral para adultos y familias, enfocada en el control preventivo y manejo de afecciones comunes.
                         </p>
-                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
-                            <li class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-medical-600 mt-0.5"></i>
-                                <span>Chequeo médico preventivo anual</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-medical-600 mt-0.5"></i>
-                                <span>Control de hipertensión y diabetes</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-medical-600 mt-0.5"></i>
-                                <span>Atención de infecciones respiratorias y digestivas</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-medical-600 mt-0.5"></i>
-                                <span>Certificados médicos y valoración preoperatoria</span>
-                            </li>
-                        </ul>
                     </div>
                     <a href="#agenda" onclick="preselectService('Consulta Médica General')" class="w-full text-center py-3 px-4 rounded-xl bg-white border border-slate-200 text-medical-700 font-semibold text-sm hover:bg-medical-600 hover:text-white hover:border-medical-600 transition-colors">
                         Agendar Consulta General
@@ -315,24 +297,6 @@
                         <p class="text-sm text-slate-600 mb-6">
                             Atención especializada de alta precisión *(personalizable según tu área médica principal)*:
                         </p>
-                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
-                            <li class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-skysoft-600 mt-0.5"></i>
-                                <span><strong>Medicina Interna:</strong> Manejo integral del paciente adulto.</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-skysoft-600 mt-0.5"></i>
-                                <span><strong>Cardiología Preventiva:</strong> Evaluación de riesgo cardiovascular.</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-skysoft-600 mt-0.5"></i>
-                                <span><strong>Endocrinología y Metabolismo:</strong> Tiroides y control metabólico.</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-skysoft-600 mt-0.5"></i>
-                                <span><strong>Nutrición Clínica:</strong> Planes alimenticios terapéuticos.</span>
-                            </li>
-                        </ul>
                     </div>
                     <a href="#agenda" onclick="preselectService('Consulta de Especialidad')" class="w-full text-center py-3 px-4 rounded-xl bg-medical-600 text-white font-semibold text-sm hover:bg-medical-700 shadow-sm transition-colors">
                         Agendar Especialidad
@@ -348,24 +312,6 @@
                         <p class="text-sm text-slate-600 mb-6">
                             Estudios ambulatorios rápidos y seguros realizados directamente en nuestro consultorio para resultados inmediatos.
                         </p>
-                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
-                            <li class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-teal-700 mt-0.5"></i>
-                                <span>Electrocardiograma (ECG) en reposo</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-teal-700 mt-0.5"></i>
-                                <span>Ecografía diagnóstica general</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-teal-700 mt-0.5"></i>
-                                <span>Monitoreo ambulatorio de presión arterial (MAPA)</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-teal-700 mt-0.5"></i>
-                                <span>Toma de muestras y pruebas rápidas de laboratorio</span>
-                            </li>
-                        </ul>
                     </div>
                     <a href="#agenda" onclick="preselectService('Procedimiento Diagnóstico')" class="w-full text-center py-3 px-4 rounded-xl bg-white border border-slate-200 text-medical-700 font-semibold text-sm hover:bg-medical-600 hover:text-white hover:border-medical-600 transition-colors">
                         Agendar Procedimiento
